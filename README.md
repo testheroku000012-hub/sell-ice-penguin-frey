@@ -10,6 +10,15 @@ One line, at most 199 characters, that sells ice to a penguin — a make.fun bou
 
 144 characters, one line, UTF-8. The pitch sells the penguin its own melting iceberg back: scarcity (the last cube), provenance (hand-chipped, single-origin glacier), and a reason to buy now (before it's gone) — with the joke landing on the first read, not a snow, cold or fish pun.
 
+## Why it works
+
+The line flips the sale: the penguin is not buying ice, it is buying back its own
+home before it disappears. Three levers do the convincing in one breath — urgency
+("melting", "last cube"), provenance ("hand-chipped, single-origin glacier"), and
+legacy ("your grandkids will ever slide on"). No snow, cold or fish joke: the humour
+comes from the transaction itself, a door-to-door pitch for something the buyer
+already owns.
+
 ## Run
 
 ```sh
